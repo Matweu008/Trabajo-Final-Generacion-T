@@ -1,0 +1,12 @@
+---
+description: Reglas del proyecto EntregaFácil
+alwaysApply: true
+---
+
+- Leé `AGENTS.md`, `docs/spec.md` y `docs/plan.md` antes de tocar código.
+- Si la spec tiene un hueco, preguntá; no lo resuelvas por tu cuenta en el código.
+- SQL solo en `backend/src/repositories/`; reglas de negocio solo en `backend/src/services/`.
+- La hora siempre sale del `Reloj` inyectado, nunca de `new Date()` dentro del service.
+- Todo cambio de base de datos es una migración nueva en `backend/migrations/`.
+- Cada regla nueva lleva tests: caso correcto, inválido y límite.
+- Nombres y textos de la interfaz en español rioplatense.
