@@ -20,7 +20,7 @@ EntregaFácil
 ```
 
 ## Cómo correrlo
-Hace falta tener **Node.js 18 o superior**.
+Hace falta tener **Node.js 20 o superior**.
 
 ```bash
 # 1. Instalar las dependencias de backend y frontend
